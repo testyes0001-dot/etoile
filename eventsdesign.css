@@ -1,0 +1,120 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;}
+.events-section {
+    padding: 80px 10%;
+    background: #0a0a0a;
+    color: white;
+}
+
+.events-section h2 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.event-card {
+    display: flex;
+    gap: 40px;
+    background: #111;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255,255,255,0.05);
+}
+
+.event-flyer {
+    width: 400px;
+    object-fit: cover;
+}
+
+.event-info {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.event-info h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.event-date,
+.event-location {
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+.event-description {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.ticket-btn {
+    display: inline-block;
+    width: fit-content;
+    padding: 14px 30px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.ticket-btn:hover {
+    background: #d9d9d9;
+    transform: translateY(-2px);
+}
+
+@media(max-width:768px){
+    .event-card{
+        flex-direction: column;
+    }
+
+    .event-flyer{
+        width:100%;
+    }
+}
+header{
+
+    position:fixed;
+    top:0;
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px 70px;
+
+    z-index:100;
+
+    background:rgba(0,0,0,.25);
+    backdrop-filter:blur(12px);
+
+}
+
+.logo{
+
+    letter-spacing:8px;
+    font-weight:700;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    margin-left:35px;
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#999;
+
+}
